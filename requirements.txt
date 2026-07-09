@@ -1,0 +1,30 @@
+# Core
+torch
+numpy
+pandas
+tqdm
+
+# Transformers stack
+transformers
+datasets
+accelerate
+
+# Parameter-efficient / quantized fine-tuning
+peft
+trl
+# NOTE: bitsandbytes (4-bit QLoRA) requires a CUDA GPU. It will not install /
+# run on CPU-only or Apple-Silicon machines. The qlora_finops_extractor project
+# is GPU-only for that reason.
+bitsandbytes
+
+# Evaluation / metrics
+evaluate
+rouge-score
+nltk
+scikit-learn
+
+# Vision (LoRA-from-scratch MNIST demo)
+torchvision
+
+# Tooling
+pytest
